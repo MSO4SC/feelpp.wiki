@@ -1,1 +1,1 @@
-- Finis Terrae II: Launch Paraview 
+- Finis Terrae II: [Launch Paraview](https://github.com/MSO4SC/feelpp/wiki/Finis-Terrae-II:-Launch-ParaView)
