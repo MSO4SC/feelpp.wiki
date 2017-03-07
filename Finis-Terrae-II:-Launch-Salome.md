@@ -8,5 +8,5 @@
 5. A new *Available desktop* appears in the bottom part of the web, you can access it by clicking the screen icon.
 6. A VNC desktop is showed. 
 7. Open a console and load the Salome module typing: `$ module load salome `
-8. Launch Salome-Platform **TUI** typing the following in the console: `$ salome_tui arg1 [arg2 ... [argN]]`
+8. Launch Salome-Platform **TUI** typing the following in the console: `$ salome_tui args`
 8. Launch Salome-Platform **GUI** typing the following in the console: `$ salome_gui`
