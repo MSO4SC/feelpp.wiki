@@ -8,7 +8,7 @@ module load gcc/6.3.0
 module load openmpi/2.0.2
 module load boost/1.63.0
 module load hdf5/1.8.18
-module load vtk/7.1.0
+module load paraview/5.2.0
 module load openblas/0.2.19
 module load petsc/3.7.5
 ```
