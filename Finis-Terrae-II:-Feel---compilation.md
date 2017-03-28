@@ -8,7 +8,7 @@ module load gcc/6.3.0
 module load openmpi/2.0.2
 module load boost/1.63.0
 module load hdf5/1.8.18
-module load vtk
+module load vtk/7.1.0
 module load openblas/0.2.19
 module load petsc/3.7.5
 ```
@@ -20,12 +20,16 @@ To create the makefiles using cmake
 ```
 mkdir -p ${HOME}/work
 cd ${HOME}/work
-cmake \
--DCMAKE_CXX_COMPILER=`which g++` \
--DCMAKE_C_COMPILER=`which gcc` \
--DFEELPP_ENABLE_GMSH=OFF \
--DVTK_DIR=/opt/cesga/vtk/VTK-7.1.0/build/ \
-$HOME/feelpp.git
+cmake -DCMAKE_CXX_COMPILER=`which g++` \
+      -DCMAKE_C_COMPILER=`which gcc`   \
+      -DGMP_LIB=/opt/cesga/easybuild/software/GMP/6.1.1-foss-2017a/lib/libgmp.a \
+      -DHDF5_DIR=/opt/cesga/easybuild/software/HDF5/1.8.18-foss-2017a  \
+      -DREADLINE_INCLUDE_DIR=/opt/cesga/easybuild/software/libreadline/6.3-foss-2017a/include/ \
+      -DREADLINE_LIBRARY=/opt/cesga/easybuild/software/libreadline/6.3-foss-2017a/lib/libreadline.a \
+      -DFFTW_LIB=/opt/cesga/easybuild/software/FFTW/3.3.6-gompi-2017a/lib/libfftw3.a \
+      -DFFTW_MPI_LIB=/opt/cesga/easybuild/software/FFTW/3.3.6-gompi-2017a/lib/libfftw3f_mpi.a \
+      -DFEELPP_ENABLE_GMSH=OFF \
+       $HOME/feelpp.git
 ```
 (Here we have to precise the dest for VTK, because there are missing binaries in /opt/cesga/vtk/7.1/ default path.
 Also I disable GMSH in that case which is not mandatory in the future)
